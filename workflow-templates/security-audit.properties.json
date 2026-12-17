@@ -1,0 +1,8 @@
+{
+    "name": "Security audit",
+    "description": "On-demand Claude security audit of the repository, using the shared lodgify-actions workflow. The report is uploaded as the security-audit artifact.",
+    "iconName": "octicon shield-check",
+    "categories": [
+        "Security"
+    ]
+}
