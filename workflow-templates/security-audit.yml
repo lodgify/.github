@@ -1,0 +1,15 @@
+name: Security audit
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  security-audit:
+    # A called workflow gets at most the permissions its caller grants:
+    # id-token is for workload identity federation with the Claude API.
+    permissions:
+      contents: read
+      id-token: write
+    uses: lodgify/lodgify-actions/.github/workflows/security-audit.yml@main
